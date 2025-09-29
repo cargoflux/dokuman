@@ -2,7 +2,7 @@ const express = require('express')
 const bodyParser = require('body-parser')
 const path = require('path')
 const fs = require('fs')
-const port = process.env.PORT || 3000
+const port = process.env.PORT || 8080
 
 const app = express()
 
@@ -37,7 +37,7 @@ app.listen(port, () => console.log(`Doküman listening on port ${port}!`))
 // -----------------------------------------------------------------------------
 
 const md = require('markdown-it')()
-const sass = require('node-sass')
+const sass = require('sass')
 const mustache = require('mustache')
 const puppeteer = require('puppeteer')
 
